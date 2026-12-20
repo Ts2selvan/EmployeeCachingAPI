@@ -1,0 +1,6 @@
+@EmployeeCachingAPI_HostAddress = http://localhost:5004
+
+GET {{EmployeeCachingAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
