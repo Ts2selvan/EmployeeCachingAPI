@@ -9,6 +9,8 @@ builder.Services.AddControllers();
 
 // Configure database context
 builder.Services.AddDatabaseConfiguration(builder.Configuration);
+// Configure application services
+builder.Services.AddApplicationServices();
 
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 builder.Services.AddEndpointsApiExplorer();
